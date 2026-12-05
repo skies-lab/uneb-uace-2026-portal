@@ -1,0 +1,159 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>UNEB UACE 2026 Help Desk</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header>
+        <h1>UNEB UACE 2026 Candidate Support Portal</h1>
+        <p>We are here to help you</p>
+
+        <nav>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="timetable.html">Timetable</a></li>
+                <li><a href="helpdesk.html">Help Desk</a></li>
+                <li><a href="guidelines.html">Guidelines</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+
+        <section>
+            <h2>UNEB Candidate Help Desk</h2>
+
+            <p>
+                Do you have a question about the UACE 2026 examinations?
+                Fill in the form below and provide the necessary details
+                so that your enquiry can be handled.
+            </p>
+
+            
+            <form action="#" method="post">
+
+                <label for="fullname">Full Name:</label>
+                <input type="text" id="fullname" name="fullname"
+                       placeholder="Enter your full name" required>
+
+                <label for="email">Email Address:</label>
+                <input type="email" id="email" name="email"
+                       placeholder="Enter your email address" required>
+
+                <label for="phone">Telephone Number:</label>
+                <input type="tel" id="phone" name="phone"
+                       placeholder="Enter your telephone number"
+                       pattern="[0-9+ ]{10,15}" required>
+
+                <label for="index">UACE Index Number:</label>
+
+                
+                <input type="text" id="index" name="index"
+                       placeholder="Example: 1234/001"
+                       pattern="[0-9]{4}/[0-9]{3}"
+                       title="Enter four digits, a slash and three digits"
+                       required>
+
+                <label for="district">Select Your District:</label>
+
+                <select id="district" name="district" required>
+                    <option value="">-- Choose District --</option>
+                    <option value="Kampala">Kampala</option>
+                    <option value="Gulu">Gulu</option>
+                    <option value="Wakiso">Wakiso</option>
+                    <option value="Lira">Lira</option>
+                    <option value="Mbarara">Mbarara</option>
+                    <option value="Mbale">Mbale</option>
+                </select>
+
+               
+                <fieldset>
+                    <legend>Who are you?</legend>
+
+                    <label>
+                        <input type="radio" name="person"
+                               value="Candidate" required>
+                        Candidate
+                    </label>
+
+                    <label>
+                        <input type="radio" name="person"
+                               value="Parent">
+                        Parent
+                    </label>
+
+                    <label>
+                        <input type="radio" name="person"
+                               value="School">
+                        School
+                    </label>
+                </fieldset>
+
+                
+                <fieldset>
+                    <legend>What is your enquiry about?</legend>
+
+                    <label>
+                        <input type="checkbox" name="topic"
+                               value="Timetable">
+                        Examination Timetable
+                    </label>
+
+                    <label>
+                        <input type="checkbox" name="topic"
+                               value="Examination Rules">
+                        Examination Rules
+                    </label>
+
+                    <label>
+                        <input type="checkbox" name="topic"
+                               value="Malpractice">
+                        Examination Malpractice
+                    </label>
+
+                    <label>
+                        <input type="checkbox" name="topic"
+                               value="Results">
+                        Examination Results
+                    </label>
+
+                    <label>
+                        <input type="checkbox" name="topic"
+                               value="Other">
+                        Other Enquiries
+                    </label>
+                </fieldset>
+
+                <label for="message">Write Your Message:</label>
+
+                <textarea id="message" name="message"
+                          rows="6"
+                          placeholder="Type your question or enquiry here..."
+                          required></textarea>
+
+                <button type="submit">Submit Enquiry</button>
+
+            </form>
+
+            
+            <a href="https://uneb.ac.ug"
+               target="_blank"
+               rel="noopener noreferrer"
+               class="uneb-button">
+                UNEB SITE
+            </a>
+
+        </section>
+
+    </main>
+
+</body>
+</html>
